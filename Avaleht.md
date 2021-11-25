@@ -1,1 +1,0 @@
-Tere tulemast meie veebilehe projekti vikikipeediasse!
