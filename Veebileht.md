@@ -1,0 +1,1 @@
+Veebilehe ülesehituseks otsustasime, et igal leheküljel on üleval sama menüü, erinevate loomaliikide jaoks on erinevad vahelehed. Loomade pildid on kogutud galeriisse.
