@@ -1,1 +1,0 @@
-Teretulemast Loomade pesa wikisse!
