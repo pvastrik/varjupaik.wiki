@@ -1,1 +1,1 @@
-Teretulemast Loomade pesa wikisse!
+Tere tulemast Loomade pesa wikisse!
